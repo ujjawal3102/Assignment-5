@@ -1,0 +1,1677 @@
+@font-face {
+  font-family: sneha;
+  src: url("Manrope-VariableFont_wght.ttf");
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "helvetica neue";
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+  background-color: #ffffff;
+}
+
+.section-1 {
+  height: 100%;
+  width: 100%;
+}
+#underline1 {
+  height: 1px;
+  background-color: #e2dcdc;
+  margin: 0 170px;
+  overflow: hidden;
+}
+
+.section-1 nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 30px 170px;
+}
+.section-1 nav .rights1 .imgs1 {
+  height: 100px;
+  width: 150px;
+  background-image: url("https://cdn.prod.website-files.com/63c3f1995d4c3581bbc944b5/63c3fed42405e70f33df42ee_logo.svg");
+  background-position: center;
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.rights1 button {
+  height: 40px;
+  width: 150px;
+  font-size: 20px;
+  margin-top: 32px;
+  border-radius: 40px;
+  background-color: #edded5;
+  border: none;
+  font-family: "sneha";
+}
+.rights1 {
+  display: flex;
+  gap: 15px;
+}
+
+.lefts1 {
+  display: flex;
+  gap: 20px;
+}
+
+.lefts1 h5 {
+  margin-top: 37px;
+  font-size: 28px;
+  font-family: "sneha";
+}
+.lefts1 button {
+  height: 50px;
+  width: 150px;
+  font-size: 20px;
+  margin-top: 28px;
+  margin-left: 10px;
+  border-radius: 40px;
+  background-color: white;
+  color: black;
+  font-family: "sneha";
+}
+
+.lefts1 button:hover {
+  background-color: black;
+  color: white;
+}
+
+#cart i {
+  background-color: rgb(243, 209, 215);
+  color: black;
+  padding: 10px;
+  border-radius: 60%;
+  padding: 10px 6px;
+}
+
+.contpart {
+  padding: 30px 170px;
+  margin-top: 150px;
+}
+.contpart h1 {
+  font-size: 120px;
+  font-family: "sneha";
+  font-weight: 500;
+}
+.contpart h4 {
+  margin-top: 20px;
+  font-size: 30px;
+  font-family: "sneha";
+  font-weight: 100;
+}
+
+.contpart button {
+  height: 70px;
+  width: 250px;
+  font-size: 20px;
+  margin-top: 32px;
+  border-radius: 40px;
+  background-color: black;
+  color: rgb(223, 212, 212);
+  border: none;
+  font-family: "sneha";
+}
+
+.contpart button:hover {
+  color: white;
+}
+
+.section-2 {
+  height: 100%;
+  width: 100%;
+  padding: 0px 170px;
+}
+
+.carousel {
+  margin-top: 20px;
+  height: 40%;
+  width: 100%;
+  overflow: hidden;
+  display: flex;
+
+  justify-content: center;
+  align-items: center;
+}
+
+.imagecar {
+  display: flex;
+
+  gap: 30px;
+  animation: bangalan 10s linear infinite;
+}
+
+.imgcar {
+  flex-shrink: 0;
+  white-space: nowrap;
+
+  padding: 30px;
+}
+
+.imgcar img {
+  height: 40px;
+}
+
+@keyframes bangalan {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-100%);
+  }
+}
+
+.midboxes {
+  margin-top: -80px;
+  height: calc(100% - 40% - 10%);
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  grid-template-rows: 1fr;
+  gap: 30px;
+}
+
+.midboxes .box1 {
+  height: 100%;
+  background-color: #f4f4f5;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  justify-content: center;
+  padding-left: 50px;
+  align-items: flex-start;
+}
+.midboxes .box2 {
+  height: 100%;
+  background-color: #f4f4f5;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  justify-content: center;
+  padding-left: 50px;
+  align-items: flex-start;
+}
+.midboxes .box3 {
+  height: 100%;
+  background-color: #f4f4f5;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  justify-content: center;
+  padding-left: 50px;
+  align-items: flex-start;
+}
+.midboxes .box4 {
+  height: 100%;
+  background-color: #f4f4f5;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  justify-content: center;
+  padding-left: 50px;
+  align-items: flex-start;
+}
+
+.box1 .heading h1 {
+  font-size: 30px;
+  font-family: "sneha";
+}
+.box1 h3 {
+  font-size: 22px;
+  font-family: "sneha";
+  color: rgb(169, 163, 163);
+}
+.box1 u {
+  font-size: 22px;
+  font-family: "sneha";
+}
+.box4 .heading h1 {
+  font-size: 30px;
+  font-family: "sneha";
+}
+.box4 h3 {
+  font-size: 22px;
+  font-family: "sneha";
+  color: rgb(169, 163, 163);
+}
+.box4 u {
+  font-size: 22px;
+  font-family: "sneha";
+}
+.box2 .heading h1 {
+  font-size: 30px;
+  font-family: "sneha";
+}
+.box2 h3 {
+  font-size: 22px;
+  font-family: "sneha";
+  color: rgb(169, 163, 163);
+}
+.box2 u {
+  font-size: 22px;
+  font-family: "sneha";
+}
+.box3 .heading h1 {
+  font-size: 30px;
+  font-family: "sneha";
+}
+.box3 h3 {
+  font-size: 22px;
+  font-family: "sneha";
+  color: rgb(169, 163, 163);
+}
+.box3 u {
+  font-size: 22px;
+  font-family: "sneha";
+}
+
+#sec2endline {
+  font-size: 20px;
+  margin-top: 100px;
+  margin-bottom: 10px;
+}
+
+#underline2 {
+  height: 1px;
+  background-color: #e2dcdc;
+
+  overflow: hidden;
+}
+
+.sec2last {
+  display: flex;
+  flex-direction: column;
+}
+
+.section-3 {
+  height: 90%;
+  width: 100%;
+}
+
+.s3top {
+  height: 15%;
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 170px;
+}
+
+.s3top h1 {
+  font-size: 70px;
+  font-family: "sneha";
+  font-weight: 500;
+}
+.s3top button {
+  height: 60px;
+  width: 140px;
+  font-size: 20px;
+  margin-top: 28px;
+  margin-left: 10px;
+  border-radius: 40px;
+  background-color: white;
+  color: black;
+  font-weight: 400;
+  font-family: "sneha";
+}
+
+.s3top button:hover {
+  background-color: black;
+  color: white;
+}
+
+.s3box {
+  height: calc(100% - 15% - 5%);
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr;
+  gap: 18px;
+  padding: 0px 170px;
+}
+
+.s3b1 {
+  height: 100%;
+
+  display: grid;
+  grid-template-rows: 90% 10%;
+
+  overflow: hidden;
+}
+
+.s3b2 {
+  height: 100%;
+
+  display: grid;
+  grid-template-rows: 90% 10%;
+
+  overflow: hidden;
+}
+
+.b1img {
+  position: relative;
+  overflow: hidden;
+}
+
+.b1img::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+
+  background-image: url("https://cdn.prod.website-files.com/63c3f1995d4c354236c944de/63c6b981e34f347cacdc73b6_project-01-thumb.webp");
+  background-size: cover;
+  background-position: center;
+
+  transform: scale(1);
+  transition: transform 0.5s ease;
+}
+
+.b1img:hover::before {
+  transform: scale(1.19);
+}
+.b2img {
+  position: relative;
+  overflow: hidden;
+}
+
+.b2img::before {
+  content: "";
+  position: absolute;
+  top: 0%;
+  left: 0%;
+  width: 100%;
+  height: 100%;
+  background-image: url("https://cdn.prod.website-files.com/63c3f1995d4c354236c944de/63c6b96d86c0c985079d8d60_project-02-thumb.webp");
+  background-size: cover;
+  background-position: center;
+  transition: transform 0.5s ease;
+  transform: scale(1);
+}
+
+.b2img:hover::before {
+  transform: scale(1.19);
+}
+.b1cont {
+  height: 100%;
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+.b1cont h1 {
+  height: 100%;
+  font-size: 30px;
+  font-family: "sneha";
+  font-weight: 100;
+}
+
+.b1cont button {
+  height: 40px;
+  width: 130px;
+  font-size: 20px;
+  margin-top: 2px;
+  margin-left: 10px;
+  border-radius: 40px;
+  background-color: white;
+  color: black;
+  font-weight: 400;
+  font-family: "sneha";
+}
+.b1cont button:hover {
+  background-color: black;
+  color: white;
+}
+.b2cont {
+  height: 100%;
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.b2cont h1 {
+  height: 100%;
+  font-size: 30px;
+  font-family: "sneha";
+  font-weight: 100;
+}
+
+.b2cont button {
+  height: 40px;
+  width: 130px;
+  font-size: 20px;
+  margin-top: 2px;
+  margin-left: 10px;
+  border-radius: 40px;
+  background-color: white;
+  color: black;
+  font-weight: 400;
+  font-family: "sneha";
+}
+.b2cont button:hover {
+  background-color: black;
+  color: white;
+}
+
+.section-4 {
+  height: 100%;
+  width: 100%;
+  padding: 20px 0px;
+}
+
+.s4box {
+  height: calc(100% - 15% - 5%);
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr;
+  gap: 18px;
+  padding: 0px 170px;
+}
+
+.s4b1 {
+  height: 100%;
+
+  display: grid;
+  grid-template-rows: 90% 10%;
+
+  overflow: hidden;
+}
+
+.s4b2 {
+  height: 100%;
+
+  display: grid;
+  grid-template-rows: 90% 10%;
+
+  overflow: hidden;
+}
+
+.b41img {
+  position: relative;
+  overflow: hidden;
+}
+
+.b41img::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+
+  background-image: url("https://cdn.prod.website-files.com/63c3f1995d4c354236c944de/63c6b953a2c1a5706f63bbe1_project-03-thumb.webp");
+  background-size: cover;
+  background-position: center;
+
+  transform: scale(1);
+  transition: transform 0.5s ease;
+}
+
+.b41img:hover::before {
+  transform: scale(1.19);
+}
+.b42img {
+  position: relative;
+  overflow: hidden;
+}
+
+.b42img::before {
+  content: "";
+  position: absolute;
+  top: 0%;
+  left: 0%;
+  width: 100%;
+  height: 100%;
+  background-image: url("https://cdn.prod.website-files.com/63c3f1995d4c354236c944de/63c6b943f334e17d7007a0ea_project-04-thumb.webp");
+  background-size: cover;
+  background-position: center;
+  transition: transform 0.5s ease;
+  transform: scale(1);
+}
+
+.b42img:hover::before {
+  transform: scale(1.19);
+}
+.b41cont {
+  height: 100%;
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+.b41cont h1 {
+  height: 100%;
+  font-size: 30px;
+  font-family: "sneha";
+  font-weight: 100;
+}
+
+.b41cont button {
+  height: 40px;
+  width: 130px;
+  font-size: 20px;
+  margin-top: 2px;
+  margin-left: 10px;
+  border-radius: 40px;
+  background-color: white;
+  color: black;
+  font-weight: 400;
+  font-family: "sneha";
+}
+.b41cont button:hover {
+  background-color: black;
+  color: white;
+}
+.b42cont {
+  height: 100%;
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.b42cont h1 {
+  height: 100%;
+  font-size: 30px;
+  font-family: "sneha";
+  font-weight: 100;
+}
+
+.b42cont button {
+  height: 40px;
+  width: 130px;
+  font-size: 20px;
+  margin-top: 2px;
+  margin-left: 10px;
+  border-radius: 40px;
+  background-color: white;
+  color: black;
+  font-weight: 400;
+  font-family: "sneha";
+}
+.b42cont button:hover {
+  background-color: black;
+  color: white;
+}
+
+.s4lower {
+  padding: 0px 170px;
+}
+
+.s4lower h1 {
+  margin-top: 100px;
+
+  font-size: 20px;
+  font-family: "sneha";
+  color: rgb(209, 199, 199);
+}
+
+#underline3 {
+  height: 1px;
+  width: 100%;
+  background-color: #e2dcdc;
+  margin-top: 20px;
+  overflow: hidden;
+}
+
+.section-5 {
+  height: 100%;
+  width: 100%;
+  padding: 10px 170px;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  gap: 30px;
+}
+
+.s5box1 {
+  background-color: #f1f5f9;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding-top: 50px;
+  padding-bottom: 50px;
+  align-items: flex-start;
+  padding-left: 60px;
+}
+
+.b1up {
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+}
+
+.s5box1 h5 {
+  font-size: 20px;
+  font-family: "sneha";
+}
+.s5box1 h2 {
+  font-size: 30px;
+  font-family: "sneha";
+  font-weight: 400;
+}
+
+.s5box1 button {
+  height: 60px;
+  width: 150px;
+  font-size: 20px;
+
+  border-radius: 40px;
+  background-color: black;
+  color: white;
+  font-weight: 400;
+  font-family: "sneha";
+}
+.s5box2 {
+  background-color: #f1f6f5;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding-top: 50px;
+  padding-bottom: 50px;
+  align-items: flex-start;
+  padding-left: 60px;
+}
+.s5box2 h5 {
+  font-size: 20px;
+  font-family: "sneha";
+  text-transform: uppercase;
+}
+.s5box2 h3 {
+  font-size: 30px;
+  font-family: "sneha";
+  font-weight: 400;
+  color: black;
+  text-transform: uppercase;
+}
+.s5box3 {
+  background-color: #f8f8f8;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding-top: 50px;
+  padding-bottom: 50px;
+  align-items: flex-start;
+  padding-left: 60px;
+}
+.s5box3 h5 {
+  font-size: 20px;
+  font-family: "sneha";
+  text-transform: uppercase;
+}
+.s5box3 h3 {
+  font-size: 30px;
+  font-family: "sneha";
+  font-weight: 400;
+  color: black;
+  text-transform: uppercase;
+}
+.s5box4 {
+}
+.s5box5 {
+  background-color: #ffffff;
+}
+.s5box6 {
+  background-color: #f8f8f8;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding-top: 50px;
+  padding-bottom: 50px;
+  align-items: flex-start;
+  padding-left: 60px;
+}
+.s5box6 h5 {
+  font-size: 20px;
+  font-family: "sneha";
+  text-transform: uppercase;
+}
+.s5box6 h3 {
+  font-size: 30px;
+  font-family: "sneha";
+  font-weight: 400;
+  color: black;
+}
+.s5box7 {
+  background-color: #f8ede3;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding-top: 50px;
+  padding-bottom: 50px;
+  align-items: flex-start;
+  padding-left: 60px;
+}
+.s5box7 h5 {
+  font-size: 20px;
+  font-family: "sneha";
+  text-transform: uppercase;
+}
+.s5box7 h3 {
+  font-size: 30px;
+  font-family: "sneha";
+  font-weight: 400;
+  color: black;
+  text-transform: uppercase;
+}
+.s5box8 {
+  background-color: #fffae7;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding-top: 50px;
+  padding-bottom: 50px;
+  align-items: flex-start;
+  padding-left: 60px;
+}
+.s5box8 h5 {
+  font-size: 20px;
+  font-family: "sneha";
+  text-transform: uppercase;
+}
+.s5box8 h3 {
+  font-size: 30px;
+  font-family: "sneha";
+  font-weight: 400;
+  color: black;
+  text-transform: uppercase;
+}
+
+.section-6 {
+  height: 100%;
+  width: 100%;
+  padding: 0px 170px;
+}
+
+.section-6 .s6upcon h1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 75px;
+
+  font-weight: 400;
+}
+
+.s6midcon {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  align-items: center;
+  margin-top: 40px;
+}
+
+.s6rig h5 {
+  font-size: 20px;
+  font-family: "sneha";
+  color: rgb(194, 186, 186);
+}
+.s6lef h5 {
+  font-size: 20px;
+  font-family: "sneha";
+  color: rgb(194, 186, 186);
+}
+
+.s6lower {
+  margin-top: 320px;
+}
+
+.s6lower h1 {
+  margin-top: 100px;
+
+  font-size: 20px;
+  font-family: "sneha";
+  color: black;
+}
+
+#underline4 {
+  height: 1px;
+  width: 100%;
+  background-color: #e2dcdc;
+  margin-top: 10px;
+  overflow: hidden;
+}
+
+.section-7 {
+  height: 100%;
+  width: 100%;
+
+  padding: 0px 170px;
+}
+
+.section-7 nav {
+  padding-top: 30px;
+}
+.section-7 nav h1 {
+  font-size: 50px;
+  font-family: "sneha";
+  font-weight: 500;
+}
+
+.section-7 nav button {
+  height: 60px;
+  width: 150px;
+  font-size: 20px;
+
+  border-radius: 40px;
+  background-color: white;
+  color: black;
+  font-weight: 400;
+  font-family: "sneha";
+}
+
+.section-7 nav button:hover {
+  background-color: black;
+  color: white;
+}
+
+.section-7 nav {
+  display: flex;
+  justify-content: space-between;
+}
+
+.section-7 .s7box {
+  height: 70%;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  grid-template-rows: 1fr;
+  margin-top: 60px;
+  gap: 20px;
+}
+
+.section-7 .s7box .s7box1 {
+  height: 100%;
+  background-color: #f1f6f5;
+  display: flex;
+  padding-top: 60px;
+  padding-bottom: 60px;
+  flex-direction: column;
+  justify-content: space-between;
+  padding-left: 80px;
+}
+
+.section-7 .s7box .s7box1 h4 {
+  font-size: 20px;
+  font-family: "sneha";
+}
+.section-7 .s7box .s7box1 h2 {
+  padding-top: 50px;
+  font-size: 30px;
+  font-family: "sneha";
+}
+.section-7 .s7box .s7box1 h5 {
+  padding-top: 20px;
+  font-size: 20px;
+  font-family: "sneha";
+  color: rgb(182, 172, 172);
+}
+
+.section-7 .s7box .s7box1 button {
+  height: 60px;
+  width: 150px;
+  font-size: 20px;
+
+  border-radius: 40px;
+  background-color: black;
+  color: white;
+  font-weight: 400;
+  font-family: "sneha";
+}
+.section-7 .s7box .s7box2 {
+  height: 100%;
+  background-color: #f1f6f5;
+}
+
+.section-7 .s7box .s7box2 .s7bimg1 {
+  height: 85%;
+  background-image: url("https://assets-global.website-files.com/63c3f1995d4c3581bbc944b5/63c68f2ecddac415070de2e8_team-01-p-500.webp");
+  background-size: cover;
+  background-position: center;
+}
+
+.section-7 .s7box .s7box2 .s7b2cont {
+  height: calc(100% - 85%);
+  background-color: #ffffff;
+  display: flex;
+  justify-content: space-between;
+  padding-top: 20px;
+}
+.section-7 .s7box .s7box2 .s7b2cont h2 {
+  font-size: 25px;
+  font-family: "sneha";
+  font-weight: 300;
+}
+.section-7 .s7box .s7box2 .s7b2cont button {
+  height: 40px;
+  width: 110px;
+  font-size: 20px;
+
+  border-radius: 40px;
+  background-color: white;
+  color: black;
+  font-weight: 400;
+  font-family: "sneha";
+}
+
+.section-7 .s7box .s7box2 .s7b2cont button:hover {
+  background-color: black;
+  color: white;
+}
+
+.section-7 .s7box .s7box3 {
+  height: 100%;
+  background-color: #f1f6f5;
+}
+
+.section-7 .s7box .s7box3 .s7bimg2 {
+  height: 85%;
+  background-image: url("https://assets-global.website-files.com/63c3f1995d4c3581bbc944b5/63c68f2e0a57ab81ad90f31f_team-02-p-500.webp");
+  background-size: cover;
+  background-position: center;
+}
+
+.section-7 .s7box .s7box3 .s7b3cont {
+  height: calc(100% - 85%);
+  background-color: #ffffff;
+  display: flex;
+  justify-content: space-between;
+  padding-top: 20px;
+}
+.section-7 .s7box .s7box3 .s7b3cont h2 {
+  font-size: 25px;
+  font-family: "sneha";
+  font-weight: 300;
+}
+.section-7 .s7box .s7box3 .s7b3cont button {
+  height: 40px;
+  width: 110px;
+  font-size: 20px;
+
+  border-radius: 40px;
+  background-color: white;
+  color: black;
+  font-weight: 400;
+  font-family: "sneha";
+}
+
+.section-7 .s7box .s7box3 .s7b3cont button:hover {
+  background-color: black;
+  color: white;
+}
+
+.section-7 .s7box .s7box4 {
+  height: 100%;
+  background-color: #f1f6f5;
+}
+
+.section-7 .s7box .s7box4 .s7bimg3 {
+  height: 85%;
+  background-image: url("https://assets-global.website-files.com/63c3f1995d4c3581bbc944b5/63c68f2ed7fe4b9a5bef7ee1_team-03-p-500.webp");
+  background-size: cover;
+  background-position: center;
+}
+
+.section-7 .s7box .s7box4 .s7b4cont {
+  height: calc(100% - 85%);
+  background-color: #ffffff;
+  display: flex;
+  justify-content: space-between;
+  padding-top: 20px;
+}
+.section-7 .s7box .s7box4 .s7b4cont h2 {
+  font-size: 25px;
+  font-family: "sneha";
+  font-weight: 300;
+}
+.section-7 .s7box .s7box4 .s7b4cont button {
+  height: 40px;
+  width: 110px;
+  font-size: 20px;
+
+  border-radius: 40px;
+  background-color: white;
+  color: black;
+  font-weight: 400;
+  font-family: "sneha";
+}
+
+.section-7 .s7box .s7box4 .s7b4cont button:hover {
+  background-color: black;
+  color: white;
+}
+
+.section-8 {
+  height: 100%;
+  width: 100%;
+  padding: 10px 170px;
+
+  display: grid;
+  grid-template-columns: 30% 20% 50%;
+  grid-template-rows: 1fr 1fr;
+  gap: 30px;
+  row-gap: 110px;
+  grid-template-areas:
+    "s8r1 s8m1 s8l1"
+    "s8r2 s8m2 s8l2";
+  background-color: #ffffff;
+}
+
+.s8r1 {
+  grid-area: s8r1;
+}
+.s8m1 {
+  grid-area: s8m1;
+  background-image: url("https://cdn.prod.website-files.com/63c3f1995d4c3581bbc944b5/63c418ce6a0062cf2d279e35_client-logo-02.svg");
+  background-size: 70%;
+  background-position: top;
+  background-repeat: no-repeat;
+}
+.s8l1 {
+  grid-area: s8l1;
+}
+.s8r2 {
+  grid-area: s8r2;
+}
+.s8m2 {
+  grid-area: s8m2;
+  background-image: url("https://cdn.prod.website-files.com/63c3f1995d4c3581bbc944b5/63c418cea9dabef95143b0c1_client-logo-06.svg");
+  background-size: 70%;
+  background-position: top;
+  background-repeat: no-repeat;
+}
+.s8l2 {
+  grid-area: s8l2;
+}
+
+.s8l1 {
+  display: flex;
+  flex-direction: column;
+  gap: 95px;
+}
+
+.s8contl11 h1 {
+  font-size: 35px;
+  font-family: "sneha";
+  font-weight: 300;
+}
+.s8contl12 h4 {
+  font-size: 16px;
+  font-family: "sneha";
+  font-weight: 300;
+}
+.s8contl13 h4 {
+  font-size: 16px;
+  font-family: "sneha";
+  font-weight: 300;
+}
+.s8l2 {
+  display: flex;
+  flex-direction: column;
+  gap: 95px;
+}
+.s8contl21 h1 {
+  font-size: 35px;
+  font-family: "sneha";
+  font-weight: 300;
+}
+
+.s8contl22 h4 {
+  font-size: 16px;
+  font-family: "sneha";
+  font-weight: 300;
+}
+.s8contl23 h4 {
+  font-size: 16px;
+  font-family: "sneha";
+  font-weight: 300;
+}
+
+.section-9 {
+  height: 100%;
+  width: 100%;
+  padding: 0px 170px;
+  padding-top: 50px;
+}
+
+.s9box {
+  height: 80%;
+  padding: 160px 80px;
+  display: flex;
+  justify-content: space-between;
+  background-color: #f1f6f5;
+}
+
+.s9r h6 {
+  font-size: 30px;
+  font-family: "sneha";
+}
+
+.s9m h1 {
+  font-size: 70px;
+  font-family: "sneha";
+  font-weight: 400;
+}
+.s9m h2 {
+  font-size: 30px;
+  font-family: "sneha";
+  font-weight: 400;
+}
+.s9m button {
+  height: 70px;
+  width: 170px;
+  font-size: 20px;
+
+  margin-top: 30px;
+
+  border-radius: 40px;
+  background-color: black;
+  color: white;
+  font-weight: 400;
+  font-family: "sneha";
+}
+
+#s9h2 {
+  margin-top: 100px;
+  font-size: 20px;
+  font-family: "sneha";
+  font-weight: 600;
+}
+
+.section-10 {
+  height: 70%;
+  width: 100%;
+  padding: 0px 170px;
+}
+
+.section-10 nav {
+  display: flex;
+  justify-content: space-between;
+}
+
+.section-10 nav h1 {
+  font-size: 50px;
+  font-family: "sneha";
+  font-weight: 300;
+}
+
+.section-10 nav button {
+  height: 60px;
+  width: 130px;
+  font-size: 20px;
+
+  margin-top: 30px;
+
+  border-radius: 40px;
+  background-color: white;
+  color: black;
+  font-weight: 400;
+  font-family: "sneha";
+}
+
+.section-10 nav button:hover {
+  background-color: black;
+  color: white;
+}
+
+.s10box {
+  height: 80%;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  grid-template-rows: 1fr;
+  gap: 20px;
+  padding-top: 30px;
+}
+
+.s10box1 {
+
+}
+.s10box2 {
+
+}
+.s10box3 {
+
+}
+.s10box4 {
+
+}
+
+.s10b1img1 {
+ position: relative;
+height: 75%;
+width: 100%;
+  overflow: hidden;
+}
+
+.s10b1img1::before {
+  
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+background-image: url("https://cdn.prod.website-files.com/63c3f1995d4c354236c944de/63c6926c3e0cadb265cce971_post-01-thumb-p-500.webp"); 
+ background-size: cover;
+  background-position: center;
+
+  transform: scale(1);
+  transition: transform 0.5s ease;
+}
+
+.s10b1img1:hover::before{
+
+  transform: scale(1.1);
+}
+.s10b2img2 {
+ position: relative;
+height: 75%;
+width: 100%;
+  overflow: hidden;
+}
+
+.s10b2img2::before {
+  
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+background-image: url("https://cdn.prod.website-files.com/63c3f1995d4c354236c944de/63c692830763057ff261e841_post-02-thumb-p-500.webp");
+ background-size: cover;
+  background-position: center;
+
+  transform: scale(1);
+  transition: transform 0.5s ease;
+}
+
+.s10b2img2:hover::before{
+
+  transform: scale(1.1);
+}
+.s10b3img3 {
+ position: relative;
+height: 75%;
+width: 100%;
+  overflow: hidden;
+}
+
+.s10b3img3::before {
+  
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+background-image: url("https://cdn.prod.website-files.com/63c3f1995d4c354236c944de/63c69293cb2ab32755a1a6d7_post-03-thumb-p-500.webp"); 
+
+background-size: cover;
+  background-position: center;
+
+  transform: scale(1);
+  transition: transform 0.5s ease;
+}
+
+.s10b3img3:hover::before{
+
+  transform: scale(1.1);
+}
+.s10b4img4 {
+ position: relative;
+height: 75%;
+width: 100%;
+  overflow: hidden;
+}
+
+.s10b4img4::before {
+  
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+background-image: url("https://cdn.prod.website-files.com/63c3f1995d4c354236c944de/63c692a30a57ab0d6c9128fe_post-04-thumb-p-500.webp");  
+background-size: cover;
+  background-position: center;
+
+  transform: scale(1);
+  transition: transform 0.5s ease;
+}
+
+.s10b4img4:hover::before{
+
+  transform: scale(1.1);
+}
+
+.s10b1cont1{
+  display: flex;
+  flex-direction: column;
+ 
+  gap: 38px;
+}
+
+
+.s10cont1u h2{
+font-size: 22px;
+font-family: "sneha";
+
+}
+
+.s10cont1d h4{
+  
+  font-size: 18px;
+  font-family: "sneha";
+}
+.s10b2cont2{
+  display: flex;
+  flex-direction: column;
+ 
+  gap: 38px;
+}
+
+
+.s10cont2u h2{
+font-size: 20px;
+font-family: "sneha";
+
+}
+
+.s10cont2d h4{
+  
+  font-size: 18px;
+  font-family: "sneha";
+}
+.s10b3cont3{
+  display: flex;
+  flex-direction: column;
+ 
+  gap: 38px;
+}
+
+
+.s10cont3u h2{
+font-size: 22px;
+font-family: "sneha";
+
+}
+
+.s10cont3d h4{
+  
+  font-size: 18px;
+  font-family: "sneha";
+}
+.s10b4cont4{
+  display: flex;
+  flex-direction: column;
+ 
+  gap: 38px;
+}
+
+
+.s10cont4u h2{
+font-size: 22px;
+font-family: "sneha";
+
+}
+
+.s10cont4d h4{
+  
+  font-size: 18px;
+  font-family: "sneha";
+}
+
+.section-11{
+  height: 70%;
+  width: 100%;
+  padding: 0px 170px;
+  
+}
+
+.s11box{
+  height: 80%;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  grid-template-rows: 1fr;
+  gap: 20px;
+  padding-top: 30px;
+}
+
+.s11box1{
+  
+}
+.s11box2{
+  
+}
+.s11box3{
+  
+}
+.s11box4{
+  
+}
+
+.s11box1{
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.s11img{
+ height: 100px;
+  width: 150px;
+  background-image: url("https://cdn.prod.website-files.com/63c3f1995d4c3581bbc944b5/63c3fed42405e70f33df42ee_logo.svg");
+  background-position: center;
+  background-size: contain;
+
+  background-repeat: no-repeat;
+}
+
+.s11icon{
+  
+  font-size: 40px;
+  font-weight: 500;
+  gap: 30px;
+  
+}
+
+.s11b2up h4{
+font-size: 20px;
+font-family: "sneha";
+
+}
+
+.s11b2up #underline5{
+height: 1px;
+  width: 100%;
+  background-color: #e2dcdc;
+  margin-top: 10px;
+  overflow: hidden;
+
+}
+.s11b3up h4{
+font-size: 20px;
+font-family: "sneha";
+
+}
+
+.s11b3up #underline6{
+height: 1px;
+  width: 100%;
+  background-color: #e2dcdc;
+  margin-top: 10px;
+  overflow: hidden;
+
+}
+.s11b4up h4{
+font-size: 20px;
+font-family: "sneha";
+
+}
+
+.s11b4up #underline7{
+height: 1px;
+  width: 100%;
+  background-color: #e2dcdc;
+  margin-top: 10px;
+  overflow: hidden;
+
+}
+
+.s11b2vernav{
+  display: flex;
+  flex-direction: column;
+  padding-top: 30px;
+  gap: 35px;
+}
+
+.s11b2vernav h3{
+  font-size: 25px;
+  font-weight: 100;
+  display: inline-block;
+  position: relative;
+  width: fit-content;
+}
+
+.s11b2vernav h3::after{
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  height: 1px;
+  background-color: black;
+  transition: width 0.3s ease;
+}
+
+.s11b2vernav h3:hover::after{
+  width: 100%;
+  
+}
+.s11b2vernav button{
+  height: 70px;
+width: 200px;
+font-size: 20px;
+
+margin-top: 30px;
+
+border-radius: 40px;
+background-color:black;
+color: white;
+font-weight: 400;
+font-family: "sneha";
+
+}
+
+.s11b3vernav{
+  display: flex;
+  flex-direction: column;
+  padding-top: 30px;
+  gap: 35px;
+}
+
+
+.s11b3vernav h3{
+  font-size: 25px;
+  font-weight: 100;
+  display: inline-block;
+  position: relative;
+  width: fit-content;
+}
+
+.s11b3vernav h3::after{
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  height: 1px;
+  background-color: black;
+  transition: width 0.3s ease;
+}
+
+.s11b3vernav h3:hover::after{
+  width: 100%;
+  
+}
+
+.s11b4vernav{
+  display: flex;
+  flex-direction: column;
+  padding-top: 30px;
+  gap: 35px;
+}
+
+
+.s11b4vernav h3{
+  font-size: 25px;
+  font-weight: 100;
+  display: inline-block;
+  position: relative;
+  width: fit-content;
+}
+
+.s11b4vernav h3::after{
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  height: 1px;
+  background-color: black;
+  transition: width 0.3s ease;
+}
+
+.s11b4vernav h3:hover::after{
+  width: 100%;
+  
+}
+
+
+.s11botttom{
+  display: flex;
+  justify-content: space-between;
+  padding-top: 90px;
+}
+
+.s11botr h3{
+  font-size: 18px;
+  font-weight: 300;
+  color: grey;     
+  font-family: "sneha";
+}
+
+.s11botr .link{
+  color: black;      
+  text-decoration: underline;
+  
+}
+
+
+.s11botl{
+  display: flex;
+  gap: 40px;
+}
+
+.s11botl1 h3{
+font-size: 18px;
+  font-weight: 300;
+  color: grey;     
+  font-family: "sneha";
+}
+.s11botl2 h3{
+font-size: 18px;
+  font-weight: 300;
+  color: grey;     
+  font-family: "sneha";
+}
+

@@ -1,0 +1,1390 @@
+@font-face {
+  font-family: sneha;
+  src: url(/CormorantGaramond-VariableFont_wght.ttf);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "helvetica neue";
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+.section-1 {
+  min-height: 75%;
+  width: 100%;
+  background-color: #ffffff;
+
+  padding-bottom: 85px;
+}
+
+.section-1 nav {
+  padding: 40px 20px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.section-1 nav .right .img1 {
+  height: 60px;
+  width: 200px;
+
+  background-image: url("https://imgs.search.brave.com/tzqnRkMQpFVWf-c1-1PAf9NfEGmYTLBsnj2I_GlTsz4/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9sb2dv/cy13b3JsZC5uZXQv/d3AtY29udGVudC91/cGxvYWRzLzIwMjMv/MDkvRHJpYmJibGUt/TG9nby01MDB4Mjgx/LnBuZw");
+  background-size: contain;
+  background-position: 70px -10px;
+  background-repeat: no-repeat;
+}
+
+.section-1 nav .right h1 {
+  font-size: 50px;
+  font-family: "sneha";
+}
+.section-1 nav .right {
+  display: flex;
+  font-size: 20px;
+  gap: 30px;
+  font-family: "sneha";
+}
+
+.section-1 nav .left .btn {
+  display: flex;
+  gap: 20px;
+}
+
+.btn button {
+  padding: 10px 20px;
+  border-radius: 40px;
+  font-size: 25px;
+}
+.btn button:nth-child(1) {
+  background-color: white;
+  color: black;
+  border: none;
+  outline: none;
+}
+.btn button:nth-child(2) {
+  background-color: black;
+  color: white;
+}
+
+.section-1 .mid {
+  text-align: center;
+}
+.section-1 .mid h1 {
+  font-size: 100px;
+  font-family: "sneha";
+}
+.section-1 .mid h4 {
+  font-size: 40px;
+  font-family: "sneha";
+}
+
+.section-1 .mid input {
+  width: 630px;
+  height: 60px;
+  padding: 10px;
+  font-size: 30px;
+  background-color: #f3f3f6;
+  border: 1px solid white;
+  border-radius: 40px;
+  margin-top: 25px;
+  font-family: "sneha";
+}
+
+.section-1 .mid span {
+  font-size: 30px;
+}
+#schicon {
+  background-color: rgb(198, 49, 74);
+  color: white;
+  padding: 10px;
+  border-radius: 50%;
+}
+
+footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  margin-top: 45px;
+}
+footer h1 {
+  font-size: 20px;
+  opacity: 0.5;
+  font-family: "sneha";
+}
+footer .btn2 {
+  display: flex;
+  gap: 15px;
+}
+footer .btn2 button {
+  padding: 10px 10px;
+  border-radius: 40px;
+  font-size: 25px;
+  border: none;
+  outline: none;
+  font-family: "sneha";
+}
+
+.section-1 .mid input:hover {
+  background-color: white;
+}
+
+span {
+  padding: 10px 15px;
+  border-radius: 30px;
+  transition: 0.3s;
+}
+
+span:hover {
+  background-color: #ffffff;
+}
+
+.btn2 button:hover {
+  background-color: white;
+}
+
+.section-2 {
+  height: 100%;
+  width: 100%;
+  background-color: #ffffff;
+  background-color: black;
+}
+
+.section-2 header {
+  height: 9%;
+  width: 100%;
+  background-color: #ffffff;
+  padding: 0px 85px;
+}
+
+.section-2 nav {
+  display: flex;
+  justify-content: space-between;
+}
+
+.section-2 nav .nav21 {
+  display: flex;
+  gap: 25px;
+}
+.section-2 nav .nav21 h1 {
+  font-size: 23px;
+  font-family: "sneha";
+  margin-top: 8px;
+}
+.section-2 nav .nav21 #disbtn {
+  font-size: 23px;
+  font-family: "sneha";
+  border-radius: 40px;
+  border: none;
+  outline: none;
+  padding: 1px 10px;
+  font-family: "sneha";
+  background-color: #f3f3f6;
+}
+.section-2 nav .btn21 i {
+  margin-left: 19px;
+}
+
+.section-2 nav .btn21 button {
+  font-size: 24px;
+  font-family: "sneha";
+  border-radius: 10px;
+  border: gray;
+
+  padding: 7px 7px;
+
+  font-family: "sneha";
+  margin-left: 60px;
+}
+.section-2 nav .btn22 button {
+  font-size: 24px;
+  font-family: "sneha";
+  border-radius: 40px;
+  border: gray;
+
+  padding: 7px 7px;
+
+  font-family: "sneha";
+  margin-right: 60px;
+}
+
+.section-2 nav .nav21 #disbtn:hover {
+  background-color: white;
+}
+.section-2 .midpart2 {
+  height: 91%;
+  width: 100%;
+  background-color: #ffffff;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  gap: 15px;
+  padding: 0px 40px;
+}
+
+.section-2 .midpart2 .box1 {
+  background-color: white;
+
+  background-color: white;
+
+  transition: 0.3s;
+}
+.section-2 .midpart2 .box2 {
+  background-color: white;
+
+  background-color: white;
+  border-radius: 20px;
+
+  transition: 0.3s;
+}
+.section-2 .midpart2 .box3 {
+  background-color: white;
+
+  background-color: white;
+  border-radius: 20px;
+
+  transition: 0.3s;
+}
+.section-2 .midpart2 .box4 {
+  background-color: white;
+
+  background-color: white;
+  border-radius: 20px;
+
+  transition: 0.3s;
+}
+.section-2 .midpart2 .box5 {
+  background-color: white;
+
+  background-color: white;
+  border-radius: 20px;
+
+  transition: 0.3s;
+}
+.section-2 .midpart2 .box6 {
+  background-color: white;
+
+  background-color: white;
+  border-radius: 20px;
+
+  transition: 0.3s;
+}
+.section-2 .midpart2 .box7 {
+  background-color: white;
+
+  background-color: white;
+  border-radius: 20px;
+
+  transition: 0.3s;
+}
+.section-2 .midpart2 .box8 {
+  background-color: white;
+
+  background-color: white;
+  border-radius: 20px;
+
+  transition: 0.3s;
+}
+
+.section-2 .midpart2 .box1 .imgb1::after {
+  content: "Fitness and step count";
+  font-family: "sneha";
+  font-size: 30px;
+
+  position: absolute;
+  left: 0;
+  bottom: -100%;
+
+  width: 100%;
+  height: 25%;
+
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0));
+
+  color: white;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 20px;
+
+  transition: 0.3s;
+}
+
+.section-2 .midpart2 .box1 .imgb1:hover::after {
+  bottom: 0;
+}
+.box1,
+.box2,
+.box3,
+.box4,
+.box5,
+.box6,
+.box7,
+.box8 {
+  display: flex;
+  flex-direction: column;
+}
+
+.section-2 .midpart2 .box1 .imgb1 {
+  height: 90%;
+  background-image: url("https://cdn.dribbble.com/userupload/18907024/file/original-5e2099f7a0dfc8a56da9dea27c01efd0.jpg?format=webp&resize=1200x900&vertical=center");
+  background-size: cover;
+  background-position: center;
+  border-radius: 30px;
+  position: relative;
+  overflow: hidden;
+}
+
+.imgc1 {
+  height: 40px;
+  width: 40px;
+  background-image: url("https://cdn.dribbble.com/users/6454839/avatars/small/a615730b861d93eaebc6a7c1ec276489.jpg?1622535470");
+  background-size: cover;
+  background-position: center;
+  border-radius: 50%;
+}
+.rightb {
+  display: flex;
+  gap: 4px;
+}
+
+.rightb h6 {
+  font-size: 18px;
+  margin-top: 10px;
+  font-family: "sneha";
+}
+
+.rightb button {
+  height: 30px;
+  padding: 0px 10px;
+  margin-top: 5px;
+
+  font-family: "sneha";
+  font-size: 20px;
+  background-color: grey;
+  color: white;
+  border: none;
+}
+
+.contb1 {
+  display: flex;
+  justify-content: space-between;
+}
+
+.contb1 .leftb {
+  font-size: 25px;
+  margin-top: 10px;
+}
+
+.imgb2 video {
+  height: 100%;
+  width: 100%;
+  position: relative;
+  transform: scaleY(1.2);
+}
+.section-2 .midpart2 .box2 .imgb2 {
+  height: 90%;
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+  border-radius: 40px;
+}
+
+.section-2 .midpart2 .box2 .imgb2::after {
+  content: "Hero 3D Anima....";
+  font-family: "sneha";
+  font-size: 30px;
+
+  position: absolute;
+  left: 0;
+  bottom: -100%;
+
+  width: 100%;
+  height: 25%;
+
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0));
+
+  color: white;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 20px;
+
+  transition: 0.3s;
+}
+
+.section-2 .midpart2 .box2 .imgb2:hover::after {
+  bottom: 0;
+}
+
+.rightb2 {
+  display: flex;
+  gap: 5px;
+}
+.rightb2 .imgc2 {
+  height: 40px;
+  width: 40px;
+  background-image: url("https://cdn.dribbble.com/users/14228077/avatars/small/0ddad37879c5ad169f685c663beba922.png?1693571474");
+  background-size: cover;
+  background-position: center;
+  border-radius: 50%;
+}
+
+.rightb2 h6 {
+  font-size: 22px;
+  margin-top: 10px;
+  font-family: "sneha";
+}
+
+.rightb2 button {
+  height: 30px;
+  padding: 0px 10px;
+  margin-top: 5px;
+  margin-top: 5px;
+  font-family: "sneha";
+  font-size: 20px;
+  background-color: grey;
+  color: white;
+  border: none;
+}
+.contb2 {
+  display: flex;
+  justify-content: space-between;
+}
+
+.contb2 .leftb2 {
+  font-size: 25px;
+  margin-top: 10px;
+}
+.section-2 .midpart2 .box3 .imgb3 {
+  height: 90%;
+  position: relative;
+  overflow: hidden;
+  border-radius: 40px;
+  background-image: url("https://cdn.dribbble.com/userupload/18901622/file/original-3ea38dfb1ce6061d88bea856bc45c1c9.jpg?format=webp&resize=400x300&vertical=center");
+  background-size: cover;
+  background-position: center;
+}
+
+.section-2 .midpart2 .box3 .imgb3::after {
+  content: "Liverage crypto and trad....";
+  font-family: "sneha";
+  font-size: 30px;
+
+  position: absolute;
+  left: 0;
+  bottom: -100%;
+
+  width: 100%;
+  height: 25%;
+
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0));
+
+  color: white;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 20px;
+
+  transition: 0.3s;
+}
+
+.rightb3 {
+  display: flex;
+  gap: 5px;
+}
+
+.rightb3 .imgc3 {
+  height: 40px;
+  width: 40px;
+  background-image: url("https://cdn.dribbble.com/users/1043230/avatars/small/092502a9a3cea1c44dd5e5f9939430b4.png?1540212885");
+  background-position: center;
+  background-size: cover;
+  border-radius: 50%;
+}
+
+.rightb3 h6 {
+  font-size: 20px;
+  margin-top: 10px;
+  font-family: "sneha";
+}
+
+.rightb3 button {
+  height: 30px;
+  padding: 0px 10px;
+
+  margin-top: 5px;
+  font-family: "sneha";
+  font-size: 20px;
+  background-color: grey;
+  color: white;
+  border: none;
+}
+
+.contb3 {
+  display: flex;
+  justify-content: space-between;
+}
+.leftb3 {
+  font-size: 25px;
+  margin-top: 10px;
+}
+
+.section-2 .midpart2 .box3 .imgb3:hover::after {
+  bottom: 0;
+}
+
+.section-2 .midpart2 .box4 .imgb4 {
+  height: 90%;
+  position: relative;
+  overflow: hidden;
+  border-radius: 40px;
+
+  background-image: url("https://cdn.dribbble.com/userupload/18916825/file/still-56dc65e9d214a0ab95778b11745b4a77.png?format=webp&resize=400x300&vertical=center");
+  background-size: cover;
+  background-position: center;
+}
+
+.section-2 .midpart2 .box4 .imgb4::after {
+  content: "Plexo";
+  font-size: 30px;
+  font-family: "sneha";
+  position: absolute;
+
+  left: 0%;
+  bottom: -100%;
+
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0));
+
+  color: white;
+
+  width: 100%;
+  height: 25%;
+  display: flex;
+
+  align-items: center;
+
+  padding: 20px;
+  transition: 0.3s;
+}
+
+.section-2 .midpart2 .box4 .imgb4:hover::after {
+  bottom: 0;
+}
+
+.rightb4 {
+  display: flex;
+  gap: 5px;
+}
+
+.rightb4 h6 {
+  font-size: 20px;
+  margin-top: 10px;
+  font-family: "sneha";
+}
+
+.rightb4 button {
+  height: 30px;
+  padding: 0px 10px;
+
+  margin-top: 5px;
+  font-family: "sneha";
+  font-size: 20px;
+  background-color: grey;
+  color: white;
+  border: none;
+}
+.contb4 {
+  display: flex;
+  justify-content: space-between;
+}
+
+.leftb4 {
+  font-size: 25px;
+  margin-top: 10px;
+}
+
+.imgc4 {
+  height: 40px;
+  width: 40px;
+  background-image: url("https://cdn.dribbble.com/users/11502486/avatars/small/a8456497e26e27118763af6fc5b5fbcc.png?1650726363");
+  background-position: center;
+  background-size: cover;
+}
+
+.section-2 .midpart2 .box5 .imgb5 {
+  height: 90%;
+  position: relative;
+  overflow: hidden;
+  border-radius: 40px;
+  background-image: url("https://cdn.dribbble.com/userupload/18860878/file/original-bb09066c4b66752294e2c8d69ee7eab7.png?format=webp&resize=400x300&vertical=center");
+  background-size: cover;
+  background-position: center;
+  transform: scaleX(1);
+}
+.section-2 .midpart2 .box5 .imgb5::after {
+  content: "Altecho-Webdesign";
+  font-family: "sneha";
+  font-size: 30px;
+
+  position: absolute;
+  left: 0%;
+  bottom: -100%;
+
+  height: 25%;
+  width: 100%;
+
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0));
+  color: white;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  transition: 0.3s;
+}
+
+.section-2 .midpart2 .box5 .imgb5:hover:after {
+  bottom: 0;
+}
+
+.rightb5 {
+  display: flex;
+  gap: 5px;
+}
+
+.rightb5 h6 {
+  font-size: 20px;
+  margin-top: 10px;
+  font-family: "sneha";
+}
+
+.rightb5 button {
+  height: 30px;
+  padding: 0px 10px;
+
+  margin-top: 5px;
+  font-family: "sneha";
+  font-size: 20px;
+  background-color: grey;
+  color: white;
+  border: none;
+}
+.contb5 {
+  display: flex;
+  justify-content: space-between;
+}
+
+.leftb5 {
+  font-size: 25px;
+  margin-top: 10px;
+}
+
+.imgc5 {
+  height: 40px;
+  width: 40px;
+  background-image: url("https://cdn.dribbble.com/users/1211065/avatars/small/b81496bc4bb212547959f523d2146f27.png?1718745884");
+  background-position: center;
+  background-size: cover;
+  border-radius: 50%;
+}
+
+.section-2 .midpart2 .box6 .imgb6 {
+  height: 90%;
+  position: relative;
+  overflow: hidden;
+  border-radius: 40px;
+  background-image: url("https://cdn.dribbble.com/userupload/15858473/file/original-4b3c43159ee3f725177f53d844da029e.png?format=webp&resize=400x300&vertical=center");
+  background-size: cover;
+  background-position: center;
+}
+
+.section-2 .midpart2 .box6 .imgb6::after {
+  content: "Fitness and step count..";
+  font-family: "sneha";
+  font-size: 30px;
+
+  position: absolute;
+  left: 0%;
+  bottom: -100%;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0));
+
+  color: white;
+  height: 25%;
+  width: 100%;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  transition: 0.3s;
+  padding: 20px;
+}
+.section-2 .midpart2 .box6 .imgb6:hover:after {
+  bottom: 0;
+}
+.rightb6 {
+  display: flex;
+  gap: 5px;
+}
+
+.rightb6 h6 {
+  font-size: 20px;
+  margin-top: 10px;
+  font-family: "sneha";
+}
+
+.rightb6 button {
+  height: 30px;
+  padding: 0px 10px;
+
+  margin-top: 5px;
+  font-family: "sneha";
+  font-size: 20px;
+  background-color: grey;
+  color: white;
+  border: none;
+}
+.contb6 {
+  display: flex;
+  justify-content: space-between;
+}
+
+.leftb6 {
+  font-size: 25px;
+  margin-top: 10px;
+}
+
+.imgc6 {
+  height: 40px;
+  width: 40px;
+  background-image: url("https://cdn.dribbble.com/users/1210294/avatars/small/bd55d9caacc12da3b44d12363637c097.png?1716388700");
+  background-position: center;
+  background-size: cover;
+  border-radius: 50%;
+}
+.section-2 .midpart2 .box7 .imgb7 {
+  height: 90%;
+  position: relative;
+  overflow: hidden;
+  border-radius: 40px;
+  background-image: url("https://cdn.dribbble.com/userupload/18865610/file/original-12d4aa04f52edb097fb1c7c7afd299be.jpg?format=webp&resize=400x300&vertical=center");
+
+  background-size: cover;
+  background-position: center;
+}
+
+.section-2 .midpart2 .box7 .imgb7::after {
+  content: "Doverange.";
+  font-family: "sneha";
+  font-size: 30px;
+
+  position: absolute;
+  left: 0%;
+  bottom: -100%;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0));
+
+  color: white;
+  height: 25%;
+  width: 100%;
+
+  display: flex;
+
+  align-items: center;
+
+  transition: 0.3s;
+  padding: 20px;
+}
+.section-2 .midpart2 .box7 .imgb7:hover:after {
+  bottom: 0;
+}
+
+.rightb7 {
+  display: flex;
+  gap: 5px;
+}
+
+.rightb7 h6 {
+  font-size: 20px;
+  margin-top: 10px;
+  font-family: "sneha";
+}
+
+.rightb7 button {
+  height: 30px;
+  padding: 0px 10px;
+
+  margin-top: 5px;
+  font-family: "sneha";
+  font-size: 20px;
+  background-color: grey;
+  color: white;
+  border: none;
+}
+.contb7 {
+  display: flex;
+  justify-content: space-between;
+}
+
+.leftb7 {
+  font-size: 25px;
+  margin-top: 10px;
+}
+
+.imgc7 {
+  height: 40px;
+  width: 40px;
+  background-image: url("https://cdn.dribbble.com/users/22136/avatars/small/9ab8f67def79c1b8c442ee1874999148.jpg?1411082459");
+  background-position: center;
+  background-size: cover;
+  border-radius: 50%;
+}
+.section-2 .midpart2 .box8 .imgb8 {
+  height: 90%;
+  position: relative;
+  overflow: hidden;
+  border-radius: 40px;
+
+  background-image: url("https://cdn.dribbble.com/userupload/18745258/file/original-d639b12b53f0aaff20ebde03f9e8f566.png?format=webp&resize=400x300&vertical=center");
+  background-size: cover;
+  background-position: center;
+}
+
+.section-2 .midpart2 .box8 .imgb8::after {
+  content: "Financial Mobile app";
+  font-family: "sneha";
+  font-size: 30px;
+
+  position: absolute;
+  left: 0%;
+  bottom: -100%;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0));
+
+  color: white;
+  height: 25%;
+  width: 100%;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  transition: 0.3s;
+  padding: 20px;
+}
+.section-2 .midpart2 .box8 .imgb8:hover:after {
+  bottom: 0;
+}
+
+.rightb8 {
+  display: flex;
+  gap: 5px;
+}
+
+.rightb8 h6 {
+  font-size: 19px;
+  margin-top: 10px;
+  font-family: "sneha";
+}
+
+.rightb8 button {
+  height: 30px;
+  padding: 0px 10px;
+
+  margin-top: 5px;
+  font-family: "sneha";
+  font-size: 20px;
+  background-color: grey;
+  color: white;
+  border: none;
+}
+.contb8 {
+  display: flex;
+  justify-content: space-between;
+}
+
+.leftb8 {
+  font-size: 25px;
+  margin-top: 10px;
+}
+
+.imgc8 {
+  height: 40px;
+  width: 40px;
+  background-image: url("https://cdn.dribbble.com/users/4949363/avatars/small/606bb85ee728fd3d78bbddf7e70b3901.jpg?1676454777");
+  background-position: center;
+  background-size: cover;
+  border-radius: 50%;
+}
+
+.section-4 {
+  height: 100%;
+  width: 100%;
+}
+
+.section-4 {
+  height: 48%;
+  width: 100%;
+  background-color: #ffffff;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  grid-template-rows: 1fr;
+  gap: 15px;
+  padding: 0px 40px;
+}
+
+.section-4 .box9 {
+  background-color: white;
+
+  background-color: white;
+
+  transition: 0.3s;
+
+  margin-top: 5px;
+}
+
+.imgb9 {
+  height: 90%;
+  position: relative;
+  overflow: hidden;
+  background-image: url("https://cdn.dribbble.com/userupload/18827550/file/still-de60b218b87ac00cf7cfe46096701d1e.png?format=webp&resize=400x300&vertical=center");
+  background-size: cover;
+  background-position: center;
+  border-radius: 40px;
+}
+.imgb9::after {
+  content: "Animated Landing Page...";
+  font-family: "sneha";
+  font-size: 25px;
+  position: absolute;
+  left: 0%;
+  bottom: -100%;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0));
+  color: white;
+  height: 25%;
+  width: 100%;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 20px;
+  transition: 0.3s;
+}
+
+.imgb9:hover::after {
+  bottom: 0;
+}
+
+.rightb9 {
+  display: flex;
+  gap: 5px;
+}
+
+.rightb9 h6 {
+  font-size: 20px;
+  margin-top: 10px;
+  font-family: "sneha";
+}
+
+.rightb9 button {
+  height: 30px;
+  padding: 0px 10px;
+
+  margin-top: 5px;
+  font-family: "sneha";
+  font-size: 20px;
+  background-color: grey;
+  color: white;
+  border: none;
+}
+.contb9 {
+  display: flex;
+  justify-content: space-between;
+}
+
+.leftb9 {
+  font-size: 25px;
+  margin-top: 10px;
+}
+
+.imgc9 {
+  height: 40px;
+  width: 40px;
+  background-image: url("https://cdn.dribbble.com/users/14095940/avatars/small/e584c0a059b6c7c4f4c23852153e5521.png?1669730203");
+  background-position: center;
+  background-size: cover;
+  border-radius: 50%;
+}
+.section-4 .box10 {
+  background-color: white;
+
+  background-color: white;
+
+  transition: 0.3s;
+
+  margin-top: 5px;
+}
+.imgb10 {
+  height: 90%;
+  position: relative;
+  overflow: hidden;
+  background-image: url("https://cdn.dribbble.com/userupload/18911411/file/original-d7cfc941b6d908e23895ee6fb3e9864f.jpg?format=webp&resize=400x300&vertical=center");
+  background-size: cover;
+  background-position: center;
+  border-radius: 40px;
+}
+.imgb10::after {
+  content: "Finance Logo";
+  font-family: "sneha";
+  font-size: 25px;
+  position: absolute;
+  left: 0%;
+  bottom: -100%;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0));
+  color: white;
+  height: 25%;
+  width: 100%;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 20px;
+  transition: 0.3s;
+}
+
+.imgb10:hover::after {
+  bottom: 0;
+}
+.section-4 .box11 {
+  background-color: white;
+
+  background-color: white;
+
+  transition: 0.3s;
+
+  margin-top: 5px;
+}
+
+.rightb10 {
+  display: flex;
+  gap: 5px;
+}
+
+.rightb10 h6 {
+  font-size: 20px;
+  margin-top: 10px;
+  font-family: "sneha";
+}
+
+.rightb10 button {
+  height: 30px;
+  padding: 0px 10px;
+
+  margin-top: 5px;
+  font-family: "sneha";
+  font-size: 20px;
+  background-color: grey;
+  color: white;
+  border: none;
+}
+.contb10 {
+  display: flex;
+  justify-content: space-between;
+}
+
+.leftb10 {
+  font-size: 25px;
+  margin-top: 10px;
+}
+
+.imgc10 {
+  height: 40px;
+  width: 40px;
+  background-image: url("https://cdn.dribbble.com/users/4438388/avatars/small/ac894a88fa8acddc8b563c266c78df08.jpg?1708976300");
+  background-position: center;
+  background-size: cover;
+  border-radius: 50%;
+}
+
+.imgb11 {
+  height: 90%;
+  position: relative;
+  overflow: hidden;
+  background-image: url("https://cdn.dribbble.com/userupload/18851563/file/original-3f5d517b52e3e5c9918aa6f29414e487.jpg?format=webp&resize=400x300&vertical=center");
+  background-size: 130%;
+  background-position: center;
+  border-radius: 40px;
+}
+.imgb11::after {
+  content: "Rapid Rabbitt Logo";
+  font-family: "sneha";
+  font-size: 25px;
+  position: absolute;
+  left: 0%;
+  bottom: -100%;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0));
+  color: white;
+  height: 25%;
+  width: 100%;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 20px;
+  transition: 0.3s;
+}
+
+.imgb11:hover::after {
+  bottom: 0;
+}
+.section-4 .box12 {
+  background-color: white;
+
+  background-color: white;
+
+  transition: 0.3s;
+
+  margin-top: 5px;
+}
+
+.rightb11 {
+  display: flex;
+  gap: 5px;
+}
+
+.rightb11 h6 {
+  font-size: 20px;
+  margin-top: 10px;
+  font-family: "sneha";
+}
+
+.rightb11 button {
+  height: 30px;
+  padding: 0px 10px;
+
+  margin-top: 5px;
+  font-family: "sneha";
+  font-size: 20px;
+  background-color: grey;
+  color: white;
+  border: none;
+}
+.contb11 {
+  display: flex;
+  justify-content: space-between;
+}
+
+.leftb11 {
+  font-size: 25px;
+  margin-top: 10px;
+}
+
+.imgc11 {
+  height: 40px;
+  width: 40px;
+  background-image: url("https://cdn.dribbble.com/users/46501/avatars/small/4d393ff0e50f52d72be6a37eeaaefcf6.jpg?1464102214");
+  background-position: center;
+  background-size: cover;
+  border-radius: 50%;
+}
+.imgb12 {
+  height: 90%;
+  position: relative;
+  overflow: hidden;
+  background-image: url("https://cdn.dribbble.com/userupload/18869949/file/original-9407889cf2190177eafb7b2469647b8f.jpg?format=webp&resize=400x300&vertical=center");
+  background-size: cover;
+  background-position: center;
+  border-radius: 40px;
+}
+.imgb12::after {
+  content: "Free Sample Pack|u..";
+  font-family: "sneha";
+  font-size: 25px;
+  position: absolute;
+  left: 0%;
+  bottom: -100%;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0));
+  color: white;
+  height: 25%;
+  width: 100%;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 20px;
+  transition: 0.3s;
+}
+
+.imgb12:hover::after {
+  bottom: 0;
+}
+
+.rightb12 {
+  display: flex;
+  gap: 5px;
+}
+
+.rightb12 h6 {
+  font-size: 20px;
+  margin-top: 10px;
+  font-family: "sneha";
+}
+
+.rightb12 button {
+  height: 30px;
+  padding: 0px 10px;
+
+  margin-top: 5px;
+  font-family: "sneha";
+  font-size: 20px;
+  background-color: grey;
+  color: white;
+  border: none;
+}
+.contb12 {
+  display: flex;
+  justify-content: space-between;
+}
+
+.leftb12 {
+  font-size: 25px;
+  margin-top: 10px;
+}
+
+.imgc12 {
+  height: 40px;
+  width: 40px;
+  background-image: url("https://cdn.dribbble.com/users/3954689/avatars/small/502c7cc4f5b1f6878438c9461aa1bcaa.jpg?1705035698");
+  background-position: center;
+  background-size: cover;
+  border-radius: 50%;
+}
+
+.section-5 {
+  height: 70%;
+  width: 100%;
+}
+.section-5 .up {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 80px;
+}
+.section-5 .up .two button {
+  padding: 10px 20px;
+  border-radius: 40px;
+  font-size: 25px;
+
+  background-color: black;
+  color: white;
+  font-family: "sneha";
+  margin-top: 15px;
+}
+.section-5 .up .three {
+  font-size: 70px;
+}
+
+.carousel {
+  margin-top: 40px;
+  height: 40%;
+  width: 100%;
+  overflow: hidden;
+  display: flex;
+
+  justify-content: center;
+  align-items: center;
+}
+
+.imagecar {
+  display: flex;
+
+  gap: 30px;
+  animation: bangalan 15s linear infinite;
+}
+
+.imgcar {
+  flex-shrink: 0;
+  white-space: nowrap;
+
+  padding: 30px;
+}
+
+.imgcar img {
+  height: 90px;
+}
+
+@keyframes bangalan {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-100%);
+  }
+}
+
+.section-5 .seclast {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  gap: 150px;
+  margin-top: 50px;
+  padding: 0 20px;
+}
+.section-5 .seclast .slimg {
+  height: 80px;
+  width: 200px;
+
+  margin-left: 40px;
+  background-image: url("https://imgs.search.brave.com/tzqnRkMQpFVWf-c1-1PAf9NfEGmYTLBsnj2I_GlTsz4/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9sb2dv/cy13b3JsZC5uZXQv/d3AtY29udGVudC91/cGxvYWRzLzIwMjMv/MDkvRHJpYmJibGUt/TG9nby01MDB4Mjgx/LnBuZw");
+  background-size: contain;
+  background-position: 60px -10px;
+  background-repeat: no-repeat;
+}
+
+.section-5 .seclast .slnav {
+  display: flex;
+  margin-top: 30px;
+  gap: 50px;
+  font-size: 20px;
+  font-family: "sneha";
+}
+
+.section-5 .seclast .sllogo {
+  margin-top: 30px;
+  font-size: 40px;
+  font-weight: 500;
+  gap: 30px;
+}
+
+.section-5 .last {
+  padding: 60px 120px;
+  display: flex;
+  justify-content: space-between;
+}
+.lright {
+  display: flex;
+  gap: 30px;
+  font-size: 20px;
+  color: grey;
+  font-family: "sneha";
+}
+
+.lleft {
+  display: flex;
+  color: grey;
+  font-size: 20px;
+  gap: 30px;
+  font-family: "sneha";
+}

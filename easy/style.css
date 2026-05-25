@@ -1,0 +1,385 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "helvetica neue";
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+main {
+  height: 100%;
+  width: 100%;
+}
+
+section {
+  height: 100%;
+  width: 100%;
+  background-color: white;
+  padding: 20px;
+}
+
+section .img {
+  height: 100%;
+  width: 100%;
+  background-image: url("https://images.unsplash.com/photo-1694508438010-45667fc37b6e?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+  background-size: cover;
+  background-position: center;
+}
+
+.nav h3 {
+  color: white;
+  font-size: 30px;
+}
+.nav {
+  height: 100px;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+}
+
+.navright {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.img .text {
+  height: calc(100% - 100px);
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.img h1 {
+  color: white;
+  font-size: 150px;
+  text-align: center;
+}
+.img span {
+  color: white;
+  font-size: 100px;
+  text-align: center;
+}
+
+.img #dash {
+  display: block;
+  width: 100px;
+  height: 5px;
+  background-color: white;
+  margin-top: 20px;
+}
+
+.section-2 {
+  height: 100%;
+  width: 100%;
+  background-color: #f5f7f6;
+
+  display: grid;
+
+  grid-template-columns: 1fr;
+
+  grid-template-rows: 130px 80px min-content 1fr;
+
+  grid-template-areas:
+    "upt1"
+    "upt"
+    "m1"
+    "img3";
+}
+.upt {
+  grid-area: upt;
+}
+
+.m1 {
+  grid-area: m1;
+}
+
+.img3 {
+  grid-area: img3;
+}
+
+.upt span {
+  font-size: 80px;
+  display: flex;
+  justify-content: center;
+
+  color: black;
+}
+
+.m1 {
+  display: flex;
+  justify-content: center;
+}
+
+.m1 span {
+  display: block;
+  width: 100px;
+  height: 5px;
+  background-color: black;
+  margin-top: 20px;
+}
+.img3 {
+  display: flex;
+  gap: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.img3 .card1 {
+  height: 500px;
+  width: 400px;
+   
+
+  box-shadow:
+    0 15px 35px rgba(0,0,0,0.25),
+    0 5px 15px rgba(0,0,0,0.15);
+  
+}
+.img3 .card2 {
+  height: 500px;
+  width: 400px;
+   
+
+  box-shadow:
+    0 15px 35px rgba(0,0,0,0.25),
+    0 5px 15px rgba(0,0,0,0.15);
+ 
+}
+.img3 .card3 {
+  height: 500px;
+  width: 400px;
+   
+
+  box-shadow:
+    0 15px 35px rgba(0,0,0,0.25),
+    0 5px 15px rgba(0,0,0,0.15);
+  
+}
+
+.section-2 .img3 .card1 .img1 {
+  height: 250px;
+background-image: url("https://images.unsplash.com/photo-1511936606692-5e0d73f6b638?q=80&w=1935&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+ background-size:  cover;
+ background-position: center;
+ 
+ 
+ 
+ box-shadow: 0 15px 40px rgba(46, 43, 43, 0.2);
+}
+
+.section-2 .img3 .card2 .img2 {
+  height: 250px;
+  background-image: url("https://images.unsplash.com/photo-1624817670169-57a1245cf3f1?q=80&w=1965&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+  background-size:  cover;
+  background-position: center;
+  
+}
+.section-2 .img3 .card3 .img3 {
+  height: 250px;
+  background-image: url("https://images.unsplash.com/photo-1536431311719-398b6704d4cc?q=80&w=1887&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+  background-size:  cover;
+  background-position: center;
+
+}
+
+ #dash2 {
+  display: block;
+  width: 100px;
+  height: 5px;
+  background-color: black;
+  margin-top: 20px;
+}
+
+
+.section-2 .img3 .card1 .content .line{
+  height: 250px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  font-size: 25px;
+  text-align: center;
+  
+  
+}
+.section-2 .img3 .card2 .content2 .line2{
+  height: 250px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  font-size: 25px;
+  text-align: center;
+  
+  
+}
+.section-2 .img3 .card3 .content3 .line3{
+  height: 250px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  font-size: 25px;
+  text-align: center;
+  
+  
+}
+
+.card1:hover{
+  transform: translateY(-8px);
+  transition: 0.3s;
+}
+.card2:hover{
+  transform: translateY(-8px);
+  transition: 0.3s;
+}
+.card3:hover{
+  transform: translateY(-8px);
+  transition: 0.3s;
+}
+
+
+.section-3{
+  height: 100%;
+  width: 100%;
+  
+}
+
+.section-3{
+  display: flex;
+  padding: 20px 20px;
+  
+}
+.section-3 .bigimg{
+  height: 100%;
+  width: 50%;
+  background-image: url("https://images.unsplash.com/photo-1621849400072-f554417f7051?q=80&w=1887&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+  background-size: cover;
+  background-position: center;
+  
+}
+
+#dash3 {
+ display: block;
+ width: 80px;
+ height: 5px;
+ background-color: black;
+ margin-top: 20px;
+}
+
+.section-3 .bigcontent{
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+gap: 140px;
+}
+
+.lower{
+  font-size: 30px;
+  text-align: center;
+}
+
+.upper h1{
+  font-size: 60px;
+  
+
+}
+
+.upper{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  
+}
+
+.section-4{
+  height: 100%;
+  width: 100%;
+  padding: 0px 20px;
+  
+}
+.section-4 .upper4{
+  height: 60%;
+  width: 100%;
+  background-color: #F5F7F6;
+
+  display: flex;
+  flex-direction: column;
+justify-content: center;
+  align-items: center;
+
+  text-align: center;
+
+  gap: 10px;
+  
+
+  
+  
+}
+.section-4 .lower4{
+  height: calc(100% - 60%);
+  width: 100%;
+  background-color: #FFFFFF;
+  
+
+}
+
+.upper4 h1{
+  font-size: 60px;
+}
+.upper4 h2{
+  font-size: 30px;
+}
+.upper4 input{
+  width: 300px;
+  height: 60px;
+  padding: 10px;
+  font-size: 20px;
+  border: 1px solid white;
+  
+}
+
+.upper4 button{
+  width: 200px;
+  height: 40px;
+  
+  font-size: 30px;
+  border: 1px solid rgb(0, 0, 0);
+}
+
+.section-4 .lower4{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 500px;
+}
+
+.lower4{
+  display: flex;
+}
+
+.lower4 .Left{
+     font-size: 40px;
+     font-weight: 600;
+    
+}
+
+
+.section-4 .right{
+  display: flex;
+  gap: 30px;
+}
